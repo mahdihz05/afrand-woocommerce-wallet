@@ -1,0 +1,7 @@
+/webapp/host-config.json
+/webapp/.env
+/webapp/instance/
+*.sqlite*
+*.db
+__pycache__/
+.venv/

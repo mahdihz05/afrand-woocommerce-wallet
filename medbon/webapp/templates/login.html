@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <link rel="preload" href="{{ url_for('static', filename='fonts/Vazirmatn-VF.woff2', v='33.003') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='medbon-logo.png') }}">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>ورود | مدبن</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css', v='medbon-20261110') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='login.css', v='medbon-20261110') }}">
+</head>
+<body class="login-page">
+  <main class="login-box">
+    <a class="brand" href="/login"><img class="brand-wordmark" src="{{ url_for('static', filename='medbon-logo.png') }}" alt="مدبن" width="1530" height="390"><span>مدبن<small>{{ 'مدیریت کیف پول مشتریان' if config.WALLET_MODE else 'دفتر فروش حضوری' }}</small></span></a>
+    <h1>ورود به پنل</h1>
+    <p class="login-intro">برای دسترسی به پنل، وارد حساب خود شوید.</p>
+    {% if error %}<div class="login-error" role="alert">{{ error }}</div>{% endif %}
+    <form method="post" action="{{ url_for('login') }}">
+      <input type="hidden" name="csrf_token" value="{{ session.auth_csrf }}">
+      <label for="username">نام کاربری</label>
+      <input class="control" id="username" name="username" autocomplete="username" dir="ltr" required autofocus>
+      <label for="password">رمز عبور</label>
+      <input class="control" id="password" name="password" type="password" autocomplete="current-password" dir="ltr" required>
+      <button type="submit" class="btn btn-primary">ورود</button>
+    </form>
+  </main>
+  <footer class="branding-footer"><a href="https://afrandtec.com/">توسعه‌یافته توسط تیم افرند</a><a href="https://mahdihz.ir/" dir="ltr">mahdihz.ir</a></footer>
+</body>
+</html>
