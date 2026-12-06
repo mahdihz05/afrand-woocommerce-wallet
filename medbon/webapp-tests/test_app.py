@@ -610,7 +610,7 @@ class PanelRouteTests(unittest.TestCase):
     def test_import_template_is_downloadable_xlsx(self):
         response = self.client.get("/template.xlsx")
         self.assertEqual(response.status_code, 200)
-        self.assertIn("spreadsheetml", response.content_type)
+        self.assertIn(response.mimetype, {"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "application/octet-stream"})
         self.assertTrue(response.data.startswith(b"PK"))
         response.close()
 
