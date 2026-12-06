@@ -1,0 +1,3 @@
+11688d9089058749e804c9c298d20ab75d113562d2ea7c599ba660f4d686e145  afrand-faraz-wallet-bridge-1.2.1.zip
+453e7d7742aff96096a90d8376b370dbc19b51f8f80e9e8b62ef05553b3d4df4  medbon-panel-currency-update.zip
+7d4af86cc21ff5154d0a58bb363bd123791aee26ef73b8a0d1216511c845b659  medbon-panel-full.zip
