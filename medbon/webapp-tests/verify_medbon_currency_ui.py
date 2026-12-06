@@ -69,4 +69,3 @@ with tempfile.TemporaryDirectory() as folder:
         thread.join()
         server.server_close()
 print('PASS: Chrome mobile viewport, each input unit, stale preview invalidation, confirmed conversion and fixed mode')
-

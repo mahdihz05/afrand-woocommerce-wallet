@@ -8,6 +8,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parent
 BRIDGE = "afrand-faraz-wallet-bridge"
 WEB_FILES = (
+    "demo/afrand-accounting-sample.xlsx",
     "passenger_wsgi.py",
     "requirements.txt",
     "run.py",
